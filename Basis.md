@@ -1,7 +1,8 @@
 # The main idea
-* Basis is a square orthogonal matrix NxN
+As known any Tensor object has a components and basis. Components are square matrix for Tensor and N array for Vector. There is assumed that there is only one global rigid and fixed orthonormal basis e[j] named GLOBAL_DEFAULT_BASIS.> there is used Einstein convention of blind indexes
+* Basis is a square orthogonal matrix NxN that provides transformation p[i] = B[i,j]e[j] from GLOBAL_DEFAULT_BASIS
 * One or many objects can be linked to the one basis
-* Influence on a basis lead to change in linked objects
+* Influencing on a basis leads to change in linked objects
 * One object are linking to the only one basis at the same time
 * Object may be changed by the three ways:
   * changing components themselves (any operation that saves rank of the object)
