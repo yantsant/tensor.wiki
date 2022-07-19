@@ -1,16 +1,16 @@
 # The main idea
 As known any Tensor object has a components and basis. Components are square matrix for Tensor and N array for Vector. There is assumed that there is only one global rigid and fixed orthonormal basis e[j] named GLOBAL_DEFAULT_BASIS.
 > there is used [Einstein notation](https://en.wikipedia.org/wiki/Einstein_notation) for blind indexes 
-* Basis is a square orthogonal matrix B NxN dimensions that provides transformation p[i] = B[i,j]e[j] from GLOBAL_DEFAULT_BASIS to the basis p[i]
-* One or many objects can be linked to the one basis
-* Influencing on a basis leads to change in linked objects
-* One object are linking to the only one basis at the same time
+* Basis is a square orthogonal matrix B NxN dimensions that provides transformation p[i] = B[i,j]e[j] from GLOBAL_DEFAULT_BASIS to the basis p[i];
+* One or many objects can be linked to the one basis;
+* Influencing on a basis leads to change in linked objects;
+* One object are linking to the only one basis at the same time;
 * Object may be changed by the three ways:
-  * changing components themselves (any operation that saves rank of the object)
-  * changing basis itself as matrix (any orthogonal transformations)
-  * changing basis to another one
+  * changing components themselves (any operation that saves rank of the object),
+  * changing basis itself as matrix (any orthogonal transformations),
+  * changing basis to another one.
 
-# Basis creation
+# Basis handler
 Basis object is object of template class `shared_handler_basis`. An example of creation of indent 3x3 matrix of double:
 
 `auto new_basis = shared_handler_basis<double, 3>(matrix_base<double, 3>(MATRIXINITTYPE::INDENT));`
