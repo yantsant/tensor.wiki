@@ -11,4 +11,5 @@ As known any Tensor object has a components and basis. Components are square mat
   * changing basis to another one
 
 # Basis creation
-Basis object is object of template class `shared_handler_basis`
+Basis object is object of template class `shared_handler_basis`. An example of creation of indent 3x3 matrix of double:
+`shared_handler_basis<double, 3>(matrix_base<double, 3>(MATRIXINITTYPE::INDENT));`
