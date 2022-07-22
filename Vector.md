@@ -9,6 +9,6 @@ and some matrix of components:
 
 so we can compose them to create an object of Vector:
 
-`auto* t = new Vector<double, DIM>(*comp, *basis);`
+`auto* v = new Vector<double, DIM>(*comp, *basis);`
 
 Idea of creation of linked and not linked Vectors is the same as for Tensors.
