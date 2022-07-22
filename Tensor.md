@@ -49,6 +49,7 @@ and some matrix of components:
 and related objects of Tensor:
 
 `auto t0 = Tensor<double, DIM>(comp0, basis);`
+
 `auto t1 = Tensor<double, DIM>(comp1, basis);`
 
 These tensors (`t0` and `t1`) will NOT be binded to the one basis. After creation they will have equal basis's components, but they can change in different ways later and there will no any influence on each other.
