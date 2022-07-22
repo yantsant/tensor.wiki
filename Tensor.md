@@ -5,4 +5,8 @@ For example we have basis handler:
 
 and some matrix of components:
 
-'auto comp = matrix_base<double, 3>(MATRIXINITTYPE::INDENT)'
+`auto comp = matrix_base<double, 3>(MATRIXINITTYPE::INDENT)`
+
+so we can compose them to create an object of Tensor:
+
+`auto t0 = Tensor<double, DIM>(comp, new_basis);`
