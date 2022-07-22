@@ -5,7 +5,7 @@ For example we have basis handler:
 
 and some matrix of components:
 
-`auto* comp = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT)`
+`auto* comp = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT);`
 
 so we can compose them to create an object of Tensor:
 
@@ -18,9 +18,9 @@ For example we have basis handler:
 
 and some matrix of components:
 
-`auto* comp0 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT)`
+`auto* comp0 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT);`
 
-`auto* comp1 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT)`
+`auto* comp1 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT);`
 
 and related objects of Tensor:
 
@@ -42,9 +42,9 @@ For this purpose we should create different basis handlers (for example from one
 
 and some matrix of components:
 
-`auto* comp0 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT)`
+`auto* comp0 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT);`
 
-`auto* comp1 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT)`
+`auto* comp1 = new matrix_base<double, 3>(MATRIXINITTYPE::INDENT);`
 
 and related objects of Tensor:
 
