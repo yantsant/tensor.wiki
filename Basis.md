@@ -15,6 +15,6 @@ Basis object is an object of the template class `shared_handler_basis`. An examp
 
 `auto new_basis = shared_handler_basis<double, 3>(matrix_base<double, 3>(MATRIXINITTYPE::INDENT));`
 
-after that any matrix operations (implemented in the class `matrix_base`) are available via `.as_matrix()` method.
+after that any matrix operations (implemented in the class `matrix_base`) are available via `.as_matrix()` method. At the same time no one object has access to `matrix_base` container via calling `.as_matrix()` (it will cause an error).
 
-There is no possibility to create another basis handler via copy constructor to prevent multiply owning. So for one matrix we have only one `shared_handler_basis` object that has access to changing handling matrix. We can create a few `shared_handler_basis` objects from the one matrix, but the will be actually different objects (from matrix will be made different `shared_ptr`'s) 
+There is no way to create another basis handler via copy constructor to prevent multiply owning. So for one matrix we have only one `shared_handler_basis` object that has access to changing handling matrix. We can create a few `shared_handler_basis` objects from the one matrix, but they will be handling different objects copied from source matrix (from matrix will be made different `shared_ptr`'s).
