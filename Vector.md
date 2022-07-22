@@ -5,7 +5,7 @@ For example we have basis handler:
 
 and some matrix of components:
 
-`auto* comp = new vect_base<double, 3>`
+`auto* comp = new vect_base<double, 3>;`
 
 so we can compose them to create an object of Vector:
 
